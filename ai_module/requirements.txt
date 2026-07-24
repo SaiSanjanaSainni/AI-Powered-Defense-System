@@ -1,0 +1,8 @@
+opencv-python
+ultralytics
+openai-whisper
+groq
+sounddevice
+numpy
+scipy
+python-dotenv

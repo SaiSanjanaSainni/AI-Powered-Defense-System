@@ -1,0 +1,13 @@
+# Ignore large model
+weights/clip/ViT-B-32.pt
+
+# Python
+__pycache__/
+*.pyc
+
+# Generated files
+uploads/
+generated_reports/
+
+# Environment
+.env

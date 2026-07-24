@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pydantic-settings
+python-dotenv
+python-multipart
+websockets
+alembic
+pytest
+httpx
+reportlab
+psycopg2-binary
+passlib[bcrypt]
+pyjwt
